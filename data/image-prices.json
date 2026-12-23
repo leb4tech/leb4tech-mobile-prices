@@ -1,17 +1,17 @@
 {
   "format": "image_price_list_v1",
-  "list_date": "2026-12-14",
+  "list_date": "2026-12-22",
   "currency": "USD",
   "currency_basis": "user_confirmed",
-  "source_url": "https://github.com/leb4tech/leb4tech-mobile-prices/blob/main/docs/source-review-2026-12-14.md",
-  "source_name": "لائحة أسعار الهواتف بتاريخ 14/12/2026",
+  "source_url": "https://github.com/leb4tech/leb4tech-mobile-prices/blob/main/docs/source-review-2026-12-22.md",
+  "source_name": "لائحة أسعار الهواتف بتاريخ 22/12/2026",
   "source_warranty_text": "One Year Warranty",
   "method": "manual_transcription_from_user_image",
   "retailer_verified": false,
   "notes_ar": [
     "الأسماء والاختصارات منقولة من الصورة؛ لم تُعتمد هوية الموديلات لدى الشركات المصنعة.",
     "لا تثبت القائمة التوفر أو حالة الأجهزة. ضمان سنة كما ورد في الصورة ويُتحقق من شروطه لدى المتجر.",
-    "تاريخ 14/12/2026 ظاهر على اللائحة. الأسعار من الصورة ولا تمثل متوسط السوق.",
+    "تاريخ 22/12/2026 ظاهر على اللائحة. الأسعار من الصورة ولا تمثل متوسط السوق.",
     "يشمل التفريغ سطور الهواتف المقروءة فقط. رابط المصدر يوثّق التفريغ، والصورة الأصلية غير محفوظة في المستودع."
   ],
   "listings": [
@@ -106,7 +106,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A57 256GB\\8R",
-      "price_usd": 480,
+      "price_usd": 475,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -114,7 +114,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A57 256GB\\12R",
-      "price_usd": 535,
+      "price_usd": 525,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -234,7 +234,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "Fold 8 Ultra 256GB\\12R",
-      "price_usd": 1670,
+      "price_usd": 1660,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -242,7 +242,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "Fold 8 Ultra 512GB\\12R",
-      "price_usd": 1850,
+      "price_usd": 1860,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -251,6 +251,14 @@
       "source_section": "Samsung",
       "listing_text": "Fold 8 Ultra 1 TERRA\\16R",
       "price_usd": 2400,
+      "availability": null,
+      "condition": null,
+      "model_identity_verified": false
+    },
+    {
+      "source_section": "Samsung",
+      "listing_text": "Tri-Fold 512GB\\12R",
+      "price_usd": 4000,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -267,6 +275,14 @@
       "source_section": "Tecno",
       "listing_text": "Pop 20 C 64GB\\4R",
       "price_usd": 113,
+      "availability": null,
+      "condition": null,
+      "model_identity_verified": false
+    },
+    {
+      "source_section": "Tecno",
+      "listing_text": "Pop 20 C 128GB\\4R",
+      "price_usd": 148,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -338,7 +354,7 @@
     {
       "source_section": "Tecno",
       "listing_text": "Pova 8 Pro Tonino Lamborghini 512GB\\12R",
-      "price_usd": 849,
+      "price_usd": 799,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -354,7 +370,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 17 256GB Sim-Esim",
-      "price_usd": 950,
+      "price_usd": 970,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -401,14 +417,6 @@
     },
     {
       "source_section": "Apple",
-      "listing_text": "iPhone 17 PM 1 Terra ESim",
-      "price_usd": 1750,
-      "availability": null,
-      "condition": null,
-      "model_identity_verified": false
-    },
-    {
-      "source_section": "Apple",
       "listing_text": "iPhone 17 PM 2 Terra Esim",
       "price_usd": 1950,
       "availability": null,
@@ -418,7 +426,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB Sim Silver",
-      "price_usd": 1620,
+      "price_usd": 1600,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -426,7 +434,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB Sim Blue",
-      "price_usd": 1620,
+      "price_usd": 1600,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -434,7 +442,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB Sim Burgund",
-      "price_usd": 1620,
+      "price_usd": 1600,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -442,7 +450,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB Sim Black",
-      "price_usd": 1620,
+      "price_usd": 1600,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -450,7 +458,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 512GB Sim Silver",
-      "price_usd": 1830,
+      "price_usd": 1910,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -458,7 +466,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 512GB Sim Blue",
-      "price_usd": 1870,
+      "price_usd": 1910,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -466,7 +474,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 512GB Sim Burgund",
-      "price_usd": 1900,
+      "price_usd": 1910,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -474,7 +482,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 512GB Sim Black",
-      "price_usd": 1880,
+      "price_usd": 1910,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -482,7 +490,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 1 Terra Sim Mix",
-      "price_usd": 2450,
+      "price_usd": 2400,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -490,7 +498,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 2 Terra Sim Mix",
-      "price_usd": 2750,
+      "price_usd": 2700,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -498,7 +506,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 256GB Sim Silver",
-      "price_usd": 1740,
+      "price_usd": 1750,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -506,7 +514,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 256GB Sim Blue",
-      "price_usd": 1780,
+      "price_usd": 1750,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -514,7 +522,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 256GB Sim Burgund",
-      "price_usd": 1790,
+      "price_usd": 1760,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -530,7 +538,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 512GB Sim Silver",
-      "price_usd": 1980,
+      "price_usd": 2000,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -538,7 +546,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 512GB Sim Blue",
-      "price_usd": 2020,
+      "price_usd": 2000,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -546,7 +554,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 512GB Sim Burgund",
-      "price_usd": 2040,
+      "price_usd": 2030,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -570,7 +578,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 2 Terra Sim Mix",
-      "price_usd": 3300,
+      "price_usd": 3200,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -578,7 +586,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB E-Sim Silver",
-      "price_usd": 1520,
+      "price_usd": 1510,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -586,7 +594,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB E-Sim Blue",
-      "price_usd": 1520,
+      "price_usd": 1510,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -594,7 +602,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB E-Sim Burgu",
-      "price_usd": 1520,
+      "price_usd": 1510,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -602,7 +610,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 256GB E-Sim Black",
-      "price_usd": 1520,
+      "price_usd": 1510,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -650,7 +658,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 Pro 2 Terra E-Sim Mix",
-      "price_usd": 2600,
+      "price_usd": 2550,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -714,7 +722,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 512GB E-Sim Black",
-      "price_usd": 1910,
+      "price_usd": 1900,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -730,7 +738,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone 18 PM 2 Terra E-Sim Mix",
-      "price_usd": 2850,
+      "price_usd": 2800,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -738,7 +746,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone Duo 256GB Mix",
-      "price_usd": 2590,
+      "price_usd": 2580,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -746,7 +754,7 @@
     {
       "source_section": "Apple",
       "listing_text": "iPhone Duo 512GB Mix",
-      "price_usd": 2950,
+      "price_usd": 2940,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
