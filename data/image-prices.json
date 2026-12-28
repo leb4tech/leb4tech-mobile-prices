@@ -1,17 +1,17 @@
 {
   "format": "image_price_list_v1",
-  "list_date": "2026-12-22",
+  "list_date": "2026-12-28",
   "currency": "USD",
   "currency_basis": "user_confirmed",
-  "source_url": "https://github.com/leb4tech/leb4tech-mobile-prices/blob/main/docs/source-review-2026-12-22.md",
-  "source_name": "لائحة أسعار الهواتف بتاريخ 22/12/2026",
+  "source_url": "https://github.com/leb4tech/leb4tech-mobile-prices/blob/main/docs/source-review-2026-12-28.md",
+  "source_name": "لائحة أسعار الهواتف بتاريخ 28/12/2026",
   "source_warranty_text": "One Year Warranty",
   "method": "manual_transcription_from_user_image",
   "retailer_verified": false,
   "notes_ar": [
     "الأسماء والاختصارات منقولة من الصورة؛ لم تُعتمد هوية الموديلات لدى الشركات المصنعة.",
     "لا تثبت القائمة التوفر أو حالة الأجهزة. ضمان سنة كما ورد في الصورة ويُتحقق من شروطه لدى المتجر.",
-    "تاريخ 22/12/2026 ظاهر على اللائحة. الأسعار من الصورة ولا تمثل متوسط السوق.",
+    "تاريخ 28/12/2026 ظاهر على اللائحة. الأسعار من الصورة ولا تمثل متوسط السوق.",
     "يشمل التفريغ سطور الهواتف المقروءة فقط. رابط المصدر يوثّق التفريغ، والصورة الأصلية غير محفوظة في المستودع."
   ],
   "listings": [
@@ -50,7 +50,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A18 128GB\\6R",
-      "price_usd": 240,
+      "price_usd": 245,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -82,7 +82,15 @@
     {
       "source_section": "Samsung",
       "listing_text": "A37 128GB\\8R",
-      "price_usd": 385,
+      "price_usd": 400,
+      "availability": null,
+      "condition": null,
+      "model_identity_verified": false
+    },
+    {
+      "source_section": "Samsung",
+      "listing_text": "A37 256GB\\8R",
+      "price_usd": 425,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -90,7 +98,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A37 256GB\\12R",
-      "price_usd": 440,
+      "price_usd": 450,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -106,7 +114,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A57 256GB\\8R",
-      "price_usd": 475,
+      "price_usd": 480,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -114,7 +122,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A57 256GB\\12R",
-      "price_usd": 525,
+      "price_usd": 530,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -122,7 +130,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "A57 512GB\\12R",
-      "price_usd": 580,
+      "price_usd": 585,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -154,7 +162,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "S26 Plus 256GB\\12R",
-      "price_usd": 960,
+      "price_usd": 1000,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
@@ -162,7 +170,7 @@
     {
       "source_section": "Samsung",
       "listing_text": "S26 Plus 512GB\\12R",
-      "price_usd": 1060,
+      "price_usd": 1100,
       "availability": null,
       "condition": null,
       "model_identity_verified": false
